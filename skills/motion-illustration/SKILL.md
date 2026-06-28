@@ -86,16 +86,17 @@ A one-browser Playwright loop seeks `t = 0, 1/30, 2/30 …`, screenshots each, t
 ## 3 · Animating sprites
 
 - Load each asset as an `Image` (inline base64 data-URI so the HTML is self-contained); `drawImage` per instance inside `save/translate/rotate/scale/restore`.
-- **Anchor at the base** so things grow from the ground: `translate(x, groundY)` then draw at `(-w/2, -h)`.
-- Entrance: scale from 0 with easing. Idle life: gentle `sin(t)` bob / sway. A blooming hero: slow organic growth (~3s).
+- **Anchor each sprite at its motion pivot** (base / center / a corner — whatever the motion needs). E.g. to rise from a line: `translate(x, baseY)` then draw at `(-w/2, -h)`.
+- Match the entrance to the idea, don't reflex to "grow": a count-up, a split/double, a slide-in, a flood, a snap, a scale-from-0 — each says something different. Idle life: gentle `sin(t)` drift.
 - Add a **grain overlay** (seeded noise) for a hand-made, Softcore texture.
 - In capture, gate on an `window.__ready()` flag once all images have decoded.
 
 ## 4 · Craft — what makes it *good*, not just moving
 
-- **Causality.** Tie cause → effect literally (a thing falls → lands → grows *at that spot*). Loosely-related parallel events read as random noise.
+- **Let the concept choose the visual — never default to one device.** The motion vocabulary must be derived from *this idea*, not reused: compounding → a dot doubling until it floods the screen (not a plant); a blank page → the first word breaking a dam of text (not a sprout); overload → tabs/windows multiplying into noise. **Reusing one device — "a thing grows up from the ground" — across unrelated concepts is the #1 reason these go stale and generic.** If you reach for "something grows" a second time, stop and ask what the concept actually looks like. (The growing-plant in the original garden piece worked *only* because the concept was literally botanical.)
+- **Causality.** Tie cause → effect literally (an input lands → something happens *at that spot*). Loosely-related parallel events read as random noise.
 - **Restraint.** Motion needs fewer elements than static design — too many and it gets noisy in motion. Keep only the core; don't overdo it.
-- **Spotlight the hero.** When one element matters (the one bloom), dim the rest and add a soft warm halo behind it.
+- **Spotlight the hero.** When one element matters (the one that "made it"), dim the rest and lift it — a halo, a scale, a color shift.
 - **Rhythm: resolve → a beat of stillness → reflect.** A closing line is a *looking-back* statement; it only lands after the action has stopped. Let the motion finish, hold a beat, *then* reveal the slogan — never overlap the conclusion with things still moving.
 - **Easing.** Never linear on anything a viewer reads. Ease the *value*, not just opacity. Overshoot for small pops; slow ease-out for growth.
 - **Semantics — don't self-sabotage.** If the piece depicts failure/withering, do **not** label it with your own product's features (it reads as "our product fails at its core jobs"). Use neutral or process language instead.
