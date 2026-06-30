@@ -2,6 +2,8 @@
 
 > Generative-illustration / 动态平面 skills for AI coding agents — **AI generates the illustration parts, code structures and animates them** into expressive, concept-driven pieces (motion poems, visual metaphors, ambient brand art).
 
+![Generative Illustration Skills — animated showcase](./showcase.gif)
+
 Not the same as [motion-design-skills](https://github.com/iart-ai/motion-design-skills) (timing/easing/AE/Remotion craft for visuals you already have). This pack is about *making the visuals generatively* — an AI draws the independent parts, and code gives them structure, life, and meaning.
 
 ## Install
