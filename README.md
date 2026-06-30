@@ -1,19 +1,19 @@
-# Motion Illustration Skills
+# Generative Illustration Skills
 
-> Animated-illustration / 动态平面 skills for AI coding agents — combine **AI-generated illustration assets** with **code-driven motion** to make expressive, concept-driven pieces (motion poems, visual metaphors, ambient brand art).
+> Generative-illustration / 动态平面 skills for AI coding agents — **AI generates the illustration parts, code structures and animates them** into expressive, concept-driven pieces (motion poems, visual metaphors, ambient brand art).
 
-The agent-native take on motion graphic design: an AI makes the visuals, code gives them life and meaning.
+Not the same as [motion-design-skills](https://github.com/iart-ai/motion-design-skills) (timing/easing/AE/Remotion craft for visuals you already have). This pack is about *making the visuals generatively* — an AI draws the independent parts, and code gives them structure, life, and meaning.
 
 ## Install
 
 ```bash
-npx skills add iart-ai/motion-illustration-skills
+npx skills add iart-ai/generative-illustration-skills
 ```
 
 Or add it as a Claude Code plugin marketplace:
 
 ```bash
-/plugin marketplace add iart-ai/motion-illustration-skills
+/plugin marketplace add iart-ai/generative-illustration-skills
 ```
 
 ## Requirements
@@ -30,7 +30,7 @@ Rendering itself needs no key. Optional: `REPLICATE_API_KEY` (cheaper Recraft), 
 
 | Skill | What it does |
 |---|---|
-| [motion-illustration](./skills/motion-illustration) | Generate isolated illustration assets with AI, composite them as sprites, and animate them frame-accurately into poetic, concept-driven motion. Covers asset prompting, background-stripping, a deterministic seek-harness render, and the craft (causality, restraint, rhythm). |
+| [generative-illustration](./skills/generative-illustration) | Generate isolated illustration assets with AI, composite them as sprites, and animate them frame-accurately into poetic, concept-driven motion. Covers asset prompting, background-stripping, a deterministic seek-harness render, and the craft (causality, restraint, rhythm). |
 
 ## The one idea
 
