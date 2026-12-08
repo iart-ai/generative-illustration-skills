@@ -1,0 +1,20 @@
+{
+  "name": "generative-illustration-skills",
+  "version": "0.1.0",
+  "description": "Generative illustration skills for AI coding agents — AI generates the illustration parts, code structures and animates them into expressive, concept-driven motion pieces.",
+  "author": {
+    "name": "iart.ai",
+    "url": "https://iart.ai"
+  },
+  "homepage": "https://iart.ai",
+  "repository": "https://github.com/iart-ai/generative-illustration-skills",
+  "license": "MIT",
+  "keywords": [
+    "generative-illustration",
+    "motion-graphics",
+    "animation",
+    "ai-art",
+    "creative-coding",
+    "claude-skill"
+  ]
+}

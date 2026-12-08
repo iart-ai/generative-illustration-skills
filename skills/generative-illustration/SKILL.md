@@ -115,6 +115,3 @@ Render the piece, build a **full-duration** contact sheet (sample frames across 
 - `render-harness.md` — full seek-harness HTML + Playwright capture + ffmpeg recipe
 - `craft.md` — causality, rhythm, restraint, spotlight, with worked examples
 
----
-
-*The craft behind iart.ai. Cost reference: a Recraft SVG ≈ $0.04, a Lyria track ≈ cents — a whole finished piece comes in under $1.*

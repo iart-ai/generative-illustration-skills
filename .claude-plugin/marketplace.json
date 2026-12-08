@@ -1,0 +1,14 @@
+{
+  "name": "generative-illustration-skills",
+  "owner": {
+    "name": "iart.ai",
+    "url": "https://iart.ai"
+  },
+  "plugins": [
+    {
+      "name": "generative-illustration-skills",
+      "source": "./",
+      "description": "Generative illustration skills for AI coding agents — AI generates the illustration parts, code structures and animates them into expressive, concept-driven motion pieces."
+    }
+  ]
+}
