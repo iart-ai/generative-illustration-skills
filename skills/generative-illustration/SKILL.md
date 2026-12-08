@@ -114,7 +114,3 @@ Render the piece, build a **full-duration** contact sheet (sample frames across 
 - `asset-pipeline.md` — asset prompting, background-strip code, Recraft/Gemini format notes
 - `render-harness.md` — full seek-harness HTML + Playwright capture + ffmpeg recipe
 - `craft.md` — causality, rhythm, restraint, spotlight, with worked examples
-
----
-
-*The craft behind iart.ai. Cost reference: a Recraft SVG ≈ $0.04, a Lyria track ≈ cents — a whole finished piece comes in under $1.*
